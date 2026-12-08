@@ -1,0 +1,1030 @@
+{
+ "new_topics": {
+  "hinge_feel": {
+   "all": 10.8,
+   "TikTok": 13.8,
+   "YouTube": 12.2,
+   "X": 8.4,
+   "Reddit": 10.0
+  },
+  "after_sales": {
+   "all": 5.0,
+   "TikTok": 3.3,
+   "YouTube": 0.6,
+   "X": 2.0,
+   "Reddit": 9.6
+  }
+ },
+ "after_sales_by_month": {
+  "2026-09": 0,
+  "2026-10": 50,
+  "2026-11": 19,
+  "2026-12": 41
+ },
+ "hinge_by_month": {
+  "2026-09": 5,
+  "2026-10": 77,
+  "2026-11": 54,
+  "2026-12": 57
+ },
+ "praise_vs_complaint": {
+  "apps_not_optimized": {
+   "complain": 20.9,
+   "praise": 6.6
+  },
+  "camera": {
+   "complain": 14.7,
+   "praise": 13.5
+  },
+  "durability_crease": {
+   "complain": 30.1,
+   "praise": 20.5
+  },
+  "price_value": {
+   "complain": 21.1,
+   "praise": 3.5
+  },
+  "weight_size_buttons": {
+   "complain": 22.2,
+   "praise": 20.7
+  },
+  "no_face_id": {
+   "complain": 12.2,
+   "praise": 6.2
+  },
+  "lag_glitches": {
+   "complain": 6.9,
+   "praise": 2.3
+  },
+  "battery_charging": {
+   "complain": 3.6,
+   "praise": 6.1
+  },
+  "screen_texture_colour": {
+   "complain": 7.3,
+   "praise": 16.4
+  },
+  "availability_esim": {
+   "complain": 5.9,
+   "praise": 2.0
+  },
+  "social_status": {
+   "complain": 1.6,
+   "praise": 2.6
+  },
+  "hinge_feel": {
+   "complain": 10.8,
+   "praise": 12.6
+  },
+  "after_sales": {
+   "complain": 5.0,
+   "praise": 3.0
+  }
+ },
+ "durability_sensitivity": {
+  "all": 30.1,
+  "excluding_reddit": 25.1,
+  "video_only": 30.4,
+  "reviews_with_transcript_youtube": 36.7
+ },
+ "rank_excl_reddit": [
+  [
+   "weight_size_buttons",
+   29.4
+  ],
+  [
+   "apps_not_optimized",
+   28.4
+  ],
+  [
+   "price_value",
+   26.1
+  ],
+  [
+   "durability_crease",
+   25.1
+  ],
+  [
+   "camera",
+   19.3
+  ],
+  [
+   "no_face_id",
+   16.0
+  ]
+ ],
+ "region_p_hinge_feel": 0.4,
+ "region_p_after_sales": 0.24,
+ "daily": {
+  "2026-09-09": {
+   "posts": 153,
+   "durability": 6,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 22
+  },
+  "2026-09-10": {
+   "posts": 93,
+   "durability": 2,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 26
+  },
+  "2026-09-11": {
+   "posts": 22,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 4
+  },
+  "2026-09-12": {
+   "posts": 14,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-09-13": {
+   "posts": 30,
+   "durability": 2,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 12
+  },
+  "2026-09-14": {
+   "posts": 6,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 2
+  },
+  "2026-09-15": {
+   "posts": 29,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 8
+  },
+  "2026-09-16": {
+   "posts": 5,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-09-17": {
+   "posts": 10,
+   "durability": 3,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-18": {
+   "posts": 5,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 0
+  },
+  "2026-09-19": {
+   "posts": 2,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-09-20": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-21": {
+   "posts": 2,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-22": {
+   "posts": 4,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-23": {
+   "posts": 3,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-24": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-26": {
+   "posts": 2,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-09-27": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-09-29": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-01": {
+   "posts": 3,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-10-02": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-10-03": {
+   "posts": 4,
+   "durability": 0,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-04": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-05": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-10": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-11": {
+   "posts": 2,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-12": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-13": {
+   "posts": 6,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-10-14": {
+   "posts": 1,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-15": {
+   "posts": 4,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-16": {
+   "posts": 23,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 4
+  },
+  "2026-10-17": {
+   "posts": 47,
+   "durability": 1,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 3
+  },
+  "2026-10-18": {
+   "posts": 10,
+   "durability": 2,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-19": {
+   "posts": 5,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 0
+  },
+  "2026-10-20": {
+   "posts": 36,
+   "durability": 1,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 6,
+   "price": 0
+  },
+  "2026-10-21": {
+   "posts": 30,
+   "durability": 2,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 4,
+   "price": 5
+  },
+  "2026-10-22": {
+   "posts": 23,
+   "durability": 1,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 2,
+   "price": 2
+  },
+  "2026-10-23": {
+   "posts": 169,
+   "durability": 22,
+   "hinge": 8,
+   "after_sales": 2,
+   "apps": 11,
+   "price": 13
+  },
+  "2026-10-24": {
+   "posts": 180,
+   "durability": 60,
+   "hinge": 10,
+   "after_sales": 4,
+   "apps": 13,
+   "price": 16
+  },
+  "2026-10-25": {
+   "posts": 78,
+   "durability": 28,
+   "hinge": 8,
+   "after_sales": 8,
+   "apps": 4,
+   "price": 12
+  },
+  "2026-10-26": {
+   "posts": 92,
+   "durability": 27,
+   "hinge": 7,
+   "after_sales": 3,
+   "apps": 4,
+   "price": 8
+  },
+  "2026-10-27": {
+   "posts": 126,
+   "durability": 59,
+   "hinge": 18,
+   "after_sales": 15,
+   "apps": 9,
+   "price": 13
+  },
+  "2026-10-28": {
+   "posts": 81,
+   "durability": 29,
+   "hinge": 4,
+   "after_sales": 0,
+   "apps": 5,
+   "price": 6
+  },
+  "2026-10-29": {
+   "posts": 54,
+   "durability": 20,
+   "hinge": 5,
+   "after_sales": 16,
+   "apps": 2,
+   "price": 4
+  },
+  "2026-10-30": {
+   "posts": 22,
+   "durability": 6,
+   "hinge": 3,
+   "after_sales": 0,
+   "apps": 4,
+   "price": 5
+  },
+  "2026-10-31": {
+   "posts": 39,
+   "durability": 23,
+   "hinge": 11,
+   "after_sales": 2,
+   "apps": 2,
+   "price": 6
+  },
+  "2026-11-01": {
+   "posts": 92,
+   "durability": 34,
+   "hinge": 4,
+   "after_sales": 4,
+   "apps": 8,
+   "price": 9
+  },
+  "2026-11-02": {
+   "posts": 28,
+   "durability": 4,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 2,
+   "price": 2
+  },
+  "2026-11-03": {
+   "posts": 13,
+   "durability": 1,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 2,
+   "price": 1
+  },
+  "2026-11-04": {
+   "posts": 20,
+   "durability": 2,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 6,
+   "price": 5
+  },
+  "2026-11-05": {
+   "posts": 66,
+   "durability": 9,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 8,
+   "price": 8
+  },
+  "2026-11-06": {
+   "posts": 22,
+   "durability": 1,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 2,
+   "price": 3
+  },
+  "2026-11-07": {
+   "posts": 15,
+   "durability": 3,
+   "hinge": 2,
+   "after_sales": 1,
+   "apps": 2,
+   "price": 0
+  },
+  "2026-11-08": {
+   "posts": 21,
+   "durability": 4,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 5,
+   "price": 4
+  },
+  "2026-11-09": {
+   "posts": 21,
+   "durability": 3,
+   "hinge": 1,
+   "after_sales": 1,
+   "apps": 3,
+   "price": 1
+  },
+  "2026-11-10": {
+   "posts": 23,
+   "durability": 4,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 3,
+   "price": 4
+  },
+  "2026-11-11": {
+   "posts": 26,
+   "durability": 6,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 1
+  },
+  "2026-11-12": {
+   "posts": 16,
+   "durability": 1,
+   "hinge": 0,
+   "after_sales": 1,
+   "apps": 5,
+   "price": 3
+  },
+  "2026-11-13": {
+   "posts": 20,
+   "durability": 5,
+   "hinge": 1,
+   "after_sales": 1,
+   "apps": 3,
+   "price": 3
+  },
+  "2026-11-14": {
+   "posts": 13,
+   "durability": 3,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 3
+  },
+  "2026-11-15": {
+   "posts": 17,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 1
+  },
+  "2026-11-16": {
+   "posts": 21,
+   "durability": 3,
+   "hinge": 3,
+   "after_sales": 1,
+   "apps": 1,
+   "price": 1
+  },
+  "2026-11-17": {
+   "posts": 18,
+   "durability": 0,
+   "hinge": 0,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-11-18": {
+   "posts": 6,
+   "durability": 2,
+   "hinge": 1,
+   "after_sales": 1,
+   "apps": 1,
+   "price": 2
+  },
+  "2026-11-19": {
+   "posts": 8,
+   "durability": 2,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 2,
+   "price": 1
+  },
+  "2026-11-20": {
+   "posts": 12,
+   "durability": 2,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 2
+  },
+  "2026-11-21": {
+   "posts": 11,
+   "durability": 1,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 0,
+   "price": 1
+  },
+  "2026-11-22": {
+   "posts": 16,
+   "durability": 4,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 3,
+   "price": 3
+  },
+  "2026-11-23": {
+   "posts": 24,
+   "durability": 6,
+   "hinge": 2,
+   "after_sales": 0,
+   "apps": 6,
+   "price": 5
+  },
+  "2026-11-24": {
+   "posts": 16,
+   "durability": 4,
+   "hinge": 3,
+   "after_sales": 0,
+   "apps": 4,
+   "price": 5
+  },
+  "2026-11-25": {
+   "posts": 19,
+   "durability": 3,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 1
+  },
+  "2026-11-26": {
+   "posts": 20,
+   "durability": 3,
+   "hinge": 2,
+   "after_sales": 1,
+   "apps": 6,
+   "price": 5
+  },
+  "2026-11-27": {
+   "posts": 21,
+   "durability": 7,
+   "hinge": 2,
+   "after_sales": 2,
+   "apps": 3,
+   "price": 3
+  },
+  "2026-11-28": {
+   "posts": 86,
+   "durability": 35,
+   "hinge": 14,
+   "after_sales": 4,
+   "apps": 1,
+   "price": 9
+  },
+  "2026-11-29": {
+   "posts": 41,
+   "durability": 16,
+   "hinge": 3,
+   "after_sales": 2,
+   "apps": 2,
+   "price": 5
+  },
+  "2026-11-30": {
+   "posts": 15,
+   "durability": 1,
+   "hinge": 1,
+   "after_sales": 0,
+   "apps": 1,
+   "price": 3
+  },
+  "2026-12-01": {
+   "posts": 43,
+   "durability": 5,
+   "hinge": 3,
+   "after_sales": 1,
+   "apps": 2,
+   "price": 5
+  },
+  "2026-12-02": {
+   "posts": 82,
+   "durability": 31,
+   "hinge": 10,
+   "after_sales": 4,
+   "apps": 10,
+   "price": 8
+  },
+  "2026-12-03": {
+   "posts": 118,
+   "durability": 28,
+   "hinge": 11,
+   "after_sales": 16,
+   "apps": 8,
+   "price": 10
+  },
+  "2026-12-04": {
+   "posts": 153,
+   "durability": 17,
+   "hinge": 10,
+   "after_sales": 5,
+   "apps": 12,
+   "price": 9
+  },
+  "2026-12-05": {
+   "posts": 123,
+   "durability": 17,
+   "hinge": 5,
+   "after_sales": 6,
+   "apps": 10,
+   "price": 9
+  },
+  "2026-12-06": {
+   "posts": 175,
+   "durability": 9,
+   "hinge": 6,
+   "after_sales": 1,
+   "apps": 9,
+   "price": 15
+  },
+  "2026-12-07": {
+   "posts": 229,
+   "durability": 22,
+   "hinge": 10,
+   "after_sales": 6,
+   "apps": 13,
+   "price": 18
+  },
+  "2026-12-08": {
+   "posts": 233,
+   "durability": 10,
+   "hinge": 2,
+   "after_sales": 2,
+   "apps": 14,
+   "price": 8
+  }
+ },
+ "weekly2": {
+  "2026-09-07": {
+   "n": 72,
+   "apps_not_optimized": 0.0,
+   "camera": 5.6,
+   "durability_crease": 6.9,
+   "price_value": 33.3,
+   "weight_size_buttons": 9.7,
+   "no_face_id": 5.6,
+   "lag_glitches": 0.0,
+   "battery_charging": 1.4,
+   "screen_texture_colour": 0.0,
+   "availability_esim": 1.4,
+   "social_status": 0.0,
+   "hinge_feel": 4.2,
+   "after_sales": 0.0
+  },
+  "2026-09-14": {
+   "n": 36,
+   "apps_not_optimized": 2.8,
+   "camera": 5.6,
+   "durability_crease": 8.3,
+   "price_value": 25.0,
+   "weight_size_buttons": 8.3,
+   "no_face_id": 2.8,
+   "lag_glitches": 2.8,
+   "battery_charging": 2.8,
+   "screen_texture_colour": 0.0,
+   "availability_esim": 2.8,
+   "social_status": 0.0,
+   "hinge_feel": 2.8,
+   "after_sales": 0.0
+  },
+  "2026-10-19": {
+   "n": 233,
+   "apps_not_optimized": 15.0,
+   "camera": 8.2,
+   "durability_crease": 30.9,
+   "price_value": 15.0,
+   "weight_size_buttons": 14.6,
+   "no_face_id": 7.3,
+   "lag_glitches": 4.3,
+   "battery_charging": 1.7,
+   "screen_texture_colour": 6.9,
+   "availability_esim": 7.3,
+   "social_status": 1.3,
+   "hinge_feel": 8.6,
+   "after_sales": 6.0
+  },
+  "2026-10-26": {
+   "n": 217,
+   "apps_not_optimized": 14.7,
+   "camera": 10.1,
+   "durability_crease": 50.7,
+   "price_value": 14.7,
+   "weight_size_buttons": 13.4,
+   "no_face_id": 8.8,
+   "lag_glitches": 5.5,
+   "battery_charging": 3.2,
+   "screen_texture_colour": 5.5,
+   "availability_esim": 5.5,
+   "social_status": 0.0,
+   "hinge_feel": 16.6,
+   "after_sales": 15.2
+  },
+  "2026-11-02": {
+   "n": 105,
+   "apps_not_optimized": 24.8,
+   "camera": 21.9,
+   "durability_crease": 18.1,
+   "price_value": 19.0,
+   "weight_size_buttons": 22.9,
+   "no_face_id": 21.0,
+   "lag_glitches": 4.8,
+   "battery_charging": 2.9,
+   "screen_texture_colour": 5.7,
+   "availability_esim": 2.9,
+   "social_status": 1.9,
+   "hinge_feel": 7.6,
+   "after_sales": 0.0
+  },
+  "2026-11-09": {
+   "n": 59,
+   "apps_not_optimized": 28.8,
+   "camera": 16.9,
+   "durability_crease": 22.0,
+   "price_value": 18.6,
+   "weight_size_buttons": 30.5,
+   "no_face_id": 11.9,
+   "lag_glitches": 11.9,
+   "battery_charging": 3.4,
+   "screen_texture_colour": 3.4,
+   "availability_esim": 3.4,
+   "social_status": 1.7,
+   "hinge_feel": 5.1,
+   "after_sales": 3.4
+  },
+  "2026-11-16": {
+   "n": 41,
+   "apps_not_optimized": 17.1,
+   "camera": 17.1,
+   "durability_crease": 26.8,
+   "price_value": 14.6,
+   "weight_size_buttons": 17.1,
+   "no_face_id": 19.5,
+   "lag_glitches": 14.6,
+   "battery_charging": 7.3,
+   "screen_texture_colour": 4.9,
+   "availability_esim": 2.4,
+   "social_status": 0.0,
+   "hinge_feel": 19.5,
+   "after_sales": 4.9
+  },
+  "2026-11-23": {
+   "n": 96,
+   "apps_not_optimized": 22.9,
+   "camera": 21.9,
+   "durability_crease": 42.7,
+   "price_value": 20.8,
+   "weight_size_buttons": 19.8,
+   "no_face_id": 11.5,
+   "lag_glitches": 10.4,
+   "battery_charging": 5.2,
+   "screen_texture_colour": 6.2,
+   "availability_esim": 7.3,
+   "social_status": 2.1,
+   "hinge_feel": 10.4,
+   "after_sales": 7.3
+  },
+  "2026-11-30": {
+   "n": 192,
+   "apps_not_optimized": 22.4,
+   "camera": 16.7,
+   "durability_crease": 25.5,
+   "price_value": 18.8,
+   "weight_size_buttons": 16.1,
+   "no_face_id": 9.9,
+   "lag_glitches": 6.8,
+   "battery_charging": 4.2,
+   "screen_texture_colour": 5.2,
+   "availability_esim": 5.2,
+   "social_status": 2.1,
+   "hinge_feel": 13.0,
+   "after_sales": 3.6
+  },
+  "2026-12-07": {
+   "n": 92,
+   "apps_not_optimized": 19.6,
+   "camera": 5.4,
+   "durability_crease": 10.9,
+   "price_value": 7.6,
+   "weight_size_buttons": 9.8,
+   "no_face_id": 3.3,
+   "lag_glitches": 5.4,
+   "battery_charging": 1.1,
+   "screen_texture_colour": 4.3,
+   "availability_esim": 1.1,
+   "social_status": 2.2,
+   "hinge_feel": 7.6,
+   "after_sales": 0.0
+  }
+ },
+ "phase_hinge_feel": {
+  "launch": 10.7,
+  "later": 10.4,
+  "p": 0.92
+ },
+ "phase_after_sales": {
+  "launch": 8.1,
+  "later": 3.6,
+  "p": 0.0015
+ },
+ "rank_views": {
+  "All platforms": {
+   "n": 1330,
+   "durability_crease": 30.1,
+   "weight_size_buttons": 22.2,
+   "apps_not_optimized": 20.9,
+   "price_value": 21.1,
+   "camera": 14.7,
+   "no_face_id": 12.2,
+   "hinge_feel": 10.8,
+   "lag_glitches": 6.9,
+   "screen_texture_colour": 7.3,
+   "after_sales": 5.0,
+   "availability_esim": 5.9,
+   "battery_charging": 3.6,
+   "social_status": 1.6
+  },
+  "Without Reddit": {
+   "n": 830,
+   "durability_crease": 25.1,
+   "weight_size_buttons": 29.4,
+   "apps_not_optimized": 28.4,
+   "price_value": 26.1,
+   "camera": 19.3,
+   "no_face_id": 16.0,
+   "hinge_feel": 11.2,
+   "lag_glitches": 9.6,
+   "screen_texture_colour": 9.0,
+   "after_sales": 2.2,
+   "availability_esim": 6.0,
+   "battery_charging": 4.8,
+   "social_status": 2.0
+  },
+  "Video only (TikTok + YouTube)": {
+   "n": 484,
+   "durability_crease": 30.4,
+   "weight_size_buttons": 43.6,
+   "apps_not_optimized": 39.0,
+   "price_value": 37.2,
+   "camera": 30.2,
+   "no_face_id": 24.8,
+   "hinge_feel": 13.2,
+   "lag_glitches": 13.6,
+   "screen_texture_colour": 13.4,
+   "after_sales": 2.3,
+   "availability_esim": 9.1,
+   "battery_charging": 7.2,
+   "social_status": 2.5
+  },
+  "Reddit only": {
+   "n": 500,
+   "durability_crease": 38.4,
+   "weight_size_buttons": 10.2,
+   "apps_not_optimized": 8.4,
+   "price_value": 12.8,
+   "camera": 7.2,
+   "no_face_id": 5.8,
+   "hinge_feel": 10.0,
+   "lag_glitches": 2.4,
+   "screen_texture_colour": 4.4,
+   "after_sales": 9.6,
+   "availability_esim": 5.8,
+   "battery_charging": 1.6,
+   "social_status": 0.8
+  }
+ }
+}

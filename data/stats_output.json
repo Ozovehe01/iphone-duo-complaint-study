@@ -1,0 +1,1073 @@
+{
+ "n_items": 3522,
+ "n_opinion": 1330,
+ "by_platform": {
+  "X": 1642,
+  "Reddit comment": 909,
+  "TikTok": 400,
+  "Reddit": 376,
+  "YouTube": 195
+ },
+ "op_by_platform": {
+  "Reddit": 500,
+  "X": 346,
+  "TikTok": 304,
+  "YouTube": 180
+ },
+ "op_by_cluster": {
+  "Global (Reddit)": 497,
+  "Anglosphere": 203,
+  "Europe": 161,
+  "East Asia": 160,
+  "Southeast Asia": 108,
+  "Latin America": 88,
+  "Middle East & N. Africa": 69,
+  "South Asia": 26,
+  "Sub-Saharan Africa": 18
+ },
+ "countries_tt": 38,
+ "date_min": "2026-09-09",
+ "date_max": "2026-12-08",
+ "types": {
+  "review": 1351,
+  "other": 938,
+  "news": 440,
+  "question": 283,
+  "joke": 226,
+  "ad": 225,
+  "unboxing": 59
+ },
+ "prev_platform": {
+  "TikTok": {
+   "apps_not_optimized": 36.8,
+   "camera": 31.6,
+   "durability_crease": 26.6,
+   "price_value": 32.9,
+   "weight_size_buttons": 32.2,
+   "no_face_id": 22.7,
+   "lag_glitches": 14.1,
+   "battery_charging": 7.2,
+   "screen_texture_colour": 8.6,
+   "availability_esim": 6.6,
+   "social_status": 1.6
+  },
+  "YouTube": {
+   "apps_not_optimized": 42.8,
+   "camera": 27.8,
+   "durability_crease": 36.7,
+   "price_value": 44.4,
+   "weight_size_buttons": 62.8,
+   "no_face_id": 28.3,
+   "lag_glitches": 12.8,
+   "battery_charging": 7.2,
+   "screen_texture_colour": 21.7,
+   "availability_esim": 13.3,
+   "social_status": 3.9
+  },
+  "X": {
+   "apps_not_optimized": 13.6,
+   "camera": 4.0,
+   "durability_crease": 17.6,
+   "price_value": 10.7,
+   "weight_size_buttons": 9.5,
+   "no_face_id": 3.8,
+   "lag_glitches": 4.0,
+   "battery_charging": 1.4,
+   "screen_texture_colour": 2.9,
+   "availability_esim": 1.7,
+   "social_status": 1.4
+  },
+  "Reddit": {
+   "apps_not_optimized": 8.4,
+   "camera": 7.2,
+   "durability_crease": 38.4,
+   "price_value": 12.8,
+   "weight_size_buttons": 10.2,
+   "no_face_id": 5.8,
+   "lag_glitches": 2.4,
+   "battery_charging": 1.6,
+   "screen_texture_colour": 4.4,
+   "availability_esim": 5.8,
+   "social_status": 0.8
+  },
+  "All": {
+   "apps_not_optimized": 20.9,
+   "camera": 14.7,
+   "durability_crease": 30.1,
+   "price_value": 21.1,
+   "weight_size_buttons": 22.2,
+   "no_face_id": 12.2,
+   "lag_glitches": 6.9,
+   "battery_charging": 3.6,
+   "screen_texture_colour": 7.3,
+   "availability_esim": 5.9,
+   "social_status": 1.6
+  }
+ },
+ "n_regional": 833,
+ "cluster_n": {
+  "Anglosphere": 203,
+  "Europe": 161,
+  "East Asia": 160,
+  "Southeast Asia": 108,
+  "South Asia": 26,
+  "Middle East & N. Africa": 69,
+  "Sub-Saharan Africa": 18,
+  "Latin America": 88
+ },
+ "region_topic": {
+  "Anglosphere": {
+   "apps_not_optimized": 29.1,
+   "camera": 21.7,
+   "durability_crease": 26.6,
+   "price_value": 21.2,
+   "weight_size_buttons": 28.1,
+   "no_face_id": 16.7,
+   "lag_glitches": 8.4,
+   "battery_charging": 6.9,
+   "screen_texture_colour": 7.4,
+   "availability_esim": 3.9,
+   "social_status": 1.0
+  },
+  "Europe": {
+   "apps_not_optimized": 31.1,
+   "camera": 16.8,
+   "durability_crease": 20.5,
+   "price_value": 26.7,
+   "weight_size_buttons": 21.1,
+   "no_face_id": 16.8,
+   "lag_glitches": 9.9,
+   "battery_charging": 4.3,
+   "screen_texture_colour": 8.7,
+   "availability_esim": 5.6,
+   "social_status": 1.2
+  },
+  "East Asia": {
+   "apps_not_optimized": 24.4,
+   "camera": 11.9,
+   "durability_crease": 25.0,
+   "price_value": 21.9,
+   "weight_size_buttons": 31.9,
+   "no_face_id": 12.5,
+   "lag_glitches": 10.0,
+   "battery_charging": 1.2,
+   "screen_texture_colour": 8.8,
+   "availability_esim": 6.9,
+   "social_status": 2.5
+  },
+  "Southeast Asia": {
+   "apps_not_optimized": 35.2,
+   "camera": 25.0,
+   "durability_crease": 22.2,
+   "price_value": 28.7,
+   "weight_size_buttons": 36.1,
+   "no_face_id": 17.6,
+   "lag_glitches": 14.8,
+   "battery_charging": 4.6,
+   "screen_texture_colour": 8.3,
+   "availability_esim": 7.4,
+   "social_status": 2.8
+  },
+  "South Asia": {
+   "apps_not_optimized": 38.5,
+   "camera": 23.1,
+   "durability_crease": 42.3,
+   "price_value": 53.8,
+   "weight_size_buttons": 65.4,
+   "no_face_id": 30.8,
+   "lag_glitches": 23.1,
+   "battery_charging": 0.0,
+   "screen_texture_colour": 19.2,
+   "availability_esim": 3.8,
+   "social_status": 0.0
+  },
+  "Middle East & N. Africa": {
+   "apps_not_optimized": 33.3,
+   "camera": 23.2,
+   "durability_crease": 29.0,
+   "price_value": 33.3,
+   "weight_size_buttons": 43.5,
+   "no_face_id": 23.2,
+   "lag_glitches": 2.9,
+   "battery_charging": 7.2,
+   "screen_texture_colour": 13.0,
+   "availability_esim": 11.6,
+   "social_status": 0.0
+  },
+  "Sub-Saharan Africa": {
+   "apps_not_optimized": 22.2,
+   "camera": 11.1,
+   "durability_crease": 27.8,
+   "price_value": 22.2,
+   "weight_size_buttons": 27.8,
+   "no_face_id": 16.7,
+   "lag_glitches": 11.1,
+   "battery_charging": 16.7,
+   "screen_texture_colour": 16.7,
+   "availability_esim": 16.7,
+   "social_status": 11.1
+  },
+  "Latin America": {
+   "apps_not_optimized": 17.0,
+   "camera": 21.6,
+   "durability_crease": 25.0,
+   "price_value": 29.5,
+   "weight_size_buttons": 15.9,
+   "no_face_id": 10.2,
+   "lag_glitches": 5.7,
+   "battery_charging": 4.5,
+   "screen_texture_colour": 6.8,
+   "availability_esim": 2.3,
+   "social_status": 4.5
+  }
+ },
+ "region_negative": {
+  "Anglosphere": 31.0,
+  "Europe": 31.7,
+  "East Asia": 37.5,
+  "Southeast Asia": 25.0,
+  "South Asia": 19.2,
+  "Middle East & N. Africa": 18.8,
+  "Sub-Saharan Africa": 11.1,
+  "Latin America": 34.1
+ },
+ "region_effect": {
+  "apps_not_optimized": {
+   "LR": 9.0,
+   "df": 7,
+   "p": 0.25,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 1.18,
+     "lo": 0.73,
+     "hi": 1.9,
+     "p": 0.5089
+    },
+    "East Asia": {
+     "OR": 0.95,
+     "lo": 0.58,
+     "hi": 1.57,
+     "p": 0.8471
+    },
+    "Southeast Asia": {
+     "OR": 1.12,
+     "lo": 0.67,
+     "hi": 1.89,
+     "p": 0.6644
+    },
+    "South Asia": {
+     "OR": 0.99,
+     "lo": 0.39,
+     "hi": 2.48,
+     "p": 0.9794
+    },
+    "Middle East & N. Africa": {
+     "OR": 0.85,
+     "lo": 0.46,
+     "hi": 1.58,
+     "p": 0.6089
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.39,
+     "lo": 0.12,
+     "hi": 1.27,
+     "p": 0.1175
+    },
+    "Latin America": {
+     "OR": 0.55,
+     "lo": 0.28,
+     "hi": 1.05,
+     "p": 0.0696
+    }
+   }
+  },
+  "camera": {
+   "LR": 7.3,
+   "df": 7,
+   "p": 0.39,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 0.87,
+     "lo": 0.49,
+     "hi": 1.53,
+     "p": 0.6207
+    },
+    "East Asia": {
+     "OR": 0.65,
+     "lo": 0.35,
+     "hi": 1.22,
+     "p": 0.1785
+    },
+    "Southeast Asia": {
+     "OR": 1.01,
+     "lo": 0.56,
+     "hi": 1.81,
+     "p": 0.9785
+    },
+    "South Asia": {
+     "OR": 0.81,
+     "lo": 0.28,
+     "hi": 2.34,
+     "p": 0.7021
+    },
+    "Middle East & N. Africa": {
+     "OR": 0.77,
+     "lo": 0.39,
+     "hi": 1.54,
+     "p": 0.4635
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.26,
+     "lo": 0.06,
+     "hi": 1.18,
+     "p": 0.0813
+    },
+    "Latin America": {
+     "OR": 1.25,
+     "lo": 0.65,
+     "hi": 2.42,
+     "p": 0.5071
+    }
+   }
+  },
+  "durability_crease": {
+   "LR": 4.8,
+   "df": 7,
+   "p": 0.68,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 0.7,
+     "lo": 0.42,
+     "hi": 1.16,
+     "p": 0.1691
+    },
+    "East Asia": {
+     "OR": 0.98,
+     "lo": 0.6,
+     "hi": 1.59,
+     "p": 0.9247
+    },
+    "Southeast Asia": {
+     "OR": 0.69,
+     "lo": 0.39,
+     "hi": 1.2,
+     "p": 0.1894
+    },
+    "South Asia": {
+     "OR": 1.32,
+     "lo": 0.54,
+     "hi": 3.24,
+     "p": 0.5399
+    },
+    "Middle East & N. Africa": {
+     "OR": 0.85,
+     "lo": 0.45,
+     "hi": 1.6,
+     "p": 0.6113
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.69,
+     "lo": 0.23,
+     "hi": 2.07,
+     "p": 0.5049
+    },
+    "Latin America": {
+     "OR": 0.97,
+     "lo": 0.54,
+     "hi": 1.74,
+     "p": 0.9255
+    }
+   }
+  },
+  "price_value": {
+   "LR": 10.5,
+   "df": 7,
+   "p": 0.16,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 1.46,
+     "lo": 0.87,
+     "hi": 2.44,
+     "p": 0.1567
+    },
+    "East Asia": {
+     "OR": 1.3,
+     "lo": 0.76,
+     "hi": 2.22,
+     "p": 0.345
+    },
+    "Southeast Asia": {
+     "OR": 1.24,
+     "lo": 0.71,
+     "hi": 2.17,
+     "p": 0.4492
+    },
+    "South Asia": {
+     "OR": 2.74,
+     "lo": 1.08,
+     "hi": 6.96,
+     "p": 0.0338
+    },
+    "Middle East & N. Africa": {
+     "OR": 1.25,
+     "lo": 0.66,
+     "hi": 2.36,
+     "p": 0.496
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.56,
+     "lo": 0.17,
+     "hi": 1.82,
+     "p": 0.3313
+    },
+    "Latin America": {
+     "OR": 1.91,
+     "lo": 1.04,
+     "hi": 3.48,
+     "p": 0.0363
+    }
+   }
+  },
+  "weight_size_buttons": {
+   "LR": 22.8,
+   "df": 7,
+   "p": 0.0018,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 0.56,
+     "lo": 0.32,
+     "hi": 0.98,
+     "p": 0.0411
+    },
+    "East Asia": {
+     "OR": 1.51,
+     "lo": 0.9,
+     "hi": 2.53,
+     "p": 0.1212
+    },
+    "Southeast Asia": {
+     "OR": 1.05,
+     "lo": 0.61,
+     "hi": 1.83,
+     "p": 0.8497
+    },
+    "South Asia": {
+     "OR": 1.82,
+     "lo": 0.65,
+     "hi": 5.1,
+     "p": 0.2558
+    },
+    "Middle East & N. Africa": {
+     "OR": 0.98,
+     "lo": 0.52,
+     "hi": 1.85,
+     "p": 0.9459
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.31,
+     "lo": 0.1,
+     "hi": 0.97,
+     "p": 0.0442
+    },
+    "Latin America": {
+     "OR": 0.5,
+     "lo": 0.25,
+     "hi": 1.0,
+     "p": 0.0509
+    }
+   }
+  },
+  "no_face_id": {
+   "LR": 3.2,
+   "df": 7,
+   "p": 0.87,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 0.99,
+     "lo": 0.54,
+     "hi": 1.81,
+     "p": 0.9828
+    },
+    "East Asia": {
+     "OR": 0.91,
+     "lo": 0.48,
+     "hi": 1.72,
+     "p": 0.7718
+    },
+    "Southeast Asia": {
+     "OR": 0.86,
+     "lo": 0.45,
+     "hi": 1.63,
+     "p": 0.6378
+    },
+    "South Asia": {
+     "OR": 1.4,
+     "lo": 0.51,
+     "hi": 3.81,
+     "p": 0.5156
+    },
+    "Middle East & N. Africa": {
+     "OR": 1.01,
+     "lo": 0.5,
+     "hi": 2.04,
+     "p": 0.9887
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.53,
+     "lo": 0.14,
+     "hi": 1.97,
+     "p": 0.341
+    },
+    "Latin America": {
+     "OR": 0.65,
+     "lo": 0.29,
+     "hi": 1.45,
+     "p": 0.2909
+    }
+   }
+  },
+  "lag_glitches": {
+   "LR": 15.2,
+   "df": 7,
+   "p": 0.034,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 1.43,
+     "lo": 0.69,
+     "hi": 2.99,
+     "p": 0.3356
+    },
+    "East Asia": {
+     "OR": 1.6,
+     "lo": 0.76,
+     "hi": 3.37,
+     "p": 0.2116
+    },
+    "Southeast Asia": {
+     "OR": 1.76,
+     "lo": 0.84,
+     "hi": 3.7,
+     "p": 0.1352
+    },
+    "South Asia": {
+     "OR": 3.27,
+     "lo": 1.04,
+     "hi": 10.29,
+     "p": 0.0426
+    },
+    "Middle East & N. Africa": {
+     "OR": 0.28,
+     "lo": 0.06,
+     "hi": 1.25,
+     "p": 0.0958
+    },
+    "Sub-Saharan Africa": {
+     "OR": 1.03,
+     "lo": 0.21,
+     "hi": 4.96,
+     "p": 0.9746
+    },
+    "Latin America": {
+     "OR": 0.75,
+     "lo": 0.26,
+     "hi": 2.13,
+     "p": 0.5902
+    }
+   }
+  },
+  "battery_charging": {
+   "error": "math range error"
+  },
+  "screen_texture_colour": {
+   "LR": 1.0,
+   "df": 7,
+   "p": 0.99,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 1.17,
+     "lo": 0.53,
+     "hi": 2.57,
+     "p": 0.6987
+    },
+    "East Asia": {
+     "OR": 1.27,
+     "lo": 0.57,
+     "hi": 2.81,
+     "p": 0.5616
+    },
+    "Southeast Asia": {
+     "OR": 0.84,
+     "lo": 0.34,
+     "hi": 2.03,
+     "p": 0.6922
+    },
+    "South Asia": {
+     "OR": 1.16,
+     "lo": 0.35,
+     "hi": 3.8,
+     "p": 0.8086
+    },
+    "Middle East & N. Africa": {
+     "OR": 1.02,
+     "lo": 0.41,
+     "hi": 2.56,
+     "p": 0.9666
+    },
+    "Sub-Saharan Africa": {
+     "OR": 1.07,
+     "lo": 0.27,
+     "hi": 4.29,
+     "p": 0.9276
+    },
+    "Latin America": {
+     "OR": 1.01,
+     "lo": 0.37,
+     "hi": 2.75,
+     "p": 0.9919
+    }
+   }
+  },
+  "availability_esim": {
+   "LR": 6.9,
+   "df": 7,
+   "p": 0.44,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 1.49,
+     "lo": 0.55,
+     "hi": 4.04,
+     "p": 0.4319
+    },
+    "East Asia": {
+     "OR": 2.05,
+     "lo": 0.78,
+     "hi": 5.37,
+     "p": 0.146
+    },
+    "Southeast Asia": {
+     "OR": 1.53,
+     "lo": 0.55,
+     "hi": 4.28,
+     "p": 0.4151
+    },
+    "South Asia": {
+     "OR": 0.46,
+     "lo": 0.05,
+     "hi": 4.04,
+     "p": 0.4835
+    },
+    "Middle East & N. Africa": {
+     "OR": 1.97,
+     "lo": 0.68,
+     "hi": 5.68,
+     "p": 0.211
+    },
+    "Sub-Saharan Africa": {
+     "OR": 2.41,
+     "lo": 0.56,
+     "hi": 10.43,
+     "p": 0.2401
+    },
+    "Latin America": {
+     "OR": 0.63,
+     "lo": 0.13,
+     "hi": 3.05,
+     "p": 0.5632
+    }
+   }
+  },
+  "social_status": {
+   "error": "math range error"
+  },
+  "negative": {
+   "LR": 1.9,
+   "df": 7,
+   "p": 0.97,
+   "OR_vs_Anglosphere": {
+    "Europe": {
+     "OR": 0.96,
+     "lo": 0.6,
+     "hi": 1.54,
+     "p": 0.8751
+    },
+    "East Asia": {
+     "OR": 1.2,
+     "lo": 0.76,
+     "hi": 1.91,
+     "p": 0.4377
+    },
+    "Southeast Asia": {
+     "OR": 0.92,
+     "lo": 0.53,
+     "hi": 1.61,
+     "p": 0.7782
+    },
+    "South Asia": {
+     "OR": 1.4,
+     "lo": 0.43,
+     "hi": 4.52,
+     "p": 0.5777
+    },
+    "Middle East & N. Africa": {
+     "OR": 0.87,
+     "lo": 0.43,
+     "hi": 1.79,
+     "p": 0.7096
+    },
+    "Sub-Saharan Africa": {
+     "OR": 0.73,
+     "lo": 0.15,
+     "hi": 3.41,
+     "p": 0.6849
+    },
+    "Latin America": {
+     "OR": 1.04,
+     "lo": 0.6,
+     "hi": 1.81,
+     "p": 0.8866
+    }
+   }
+  }
+ },
+ "hypotheses": [
+  {
+   "label": "H1 Price complaints: West (Anglosphere+Europe) vs East Asia",
+   "rate_A": 23.6,
+   "rate_B": 21.9,
+   "nA": 364,
+   "nB": 160,
+   "OR": 0.9,
+   "lo": 0.56,
+   "hi": 1.47,
+   "p": 0.68
+  },
+  {
+   "label": "H2 Handling complaints: East Asia vs Anglosphere",
+   "rate_A": 31.9,
+   "rate_B": 28.1,
+   "nA": 160,
+   "nB": 203,
+   "OR": 1.58,
+   "lo": 0.94,
+   "hi": 2.65,
+   "p": 0.083
+  },
+  {
+   "label": "H2b Durability complaints: East Asia vs Anglosphere",
+   "rate_A": 25.0,
+   "rate_B": 26.6,
+   "nA": 160,
+   "nB": 203,
+   "OR": 0.93,
+   "lo": 0.57,
+   "hi": 1.52,
+   "p": 0.78
+  },
+  {
+   "label": "H3 Screen/social (UK pattern): Anglosphere vs rest",
+   "rate_A": 7.4,
+   "rate_B": 8.9,
+   "nA": 203,
+   "nB": 586,
+   "OR": 0.96,
+   "lo": 0.51,
+   "hi": 1.78,
+   "p": 0.89
+  }
+ ],
+ "apps_range": {
+  "Anglosphere": 29.1,
+  "Europe": 31.1,
+  "East Asia": 24.4,
+  "Southeast Asia": 35.2,
+  "Middle East & N. Africa": 33.3,
+  "Latin America": 17.0
+ },
+ "weekly": {
+  "2026-09-07": {
+   "n": 72,
+   "neg": 23.6,
+   "apps_not_optimized": 0.0,
+   "camera": 5.6,
+   "durability_crease": 6.9,
+   "price_value": 33.3,
+   "weight_size_buttons": 9.7,
+   "no_face_id": 5.6,
+   "lag_glitches": 0.0,
+   "battery_charging": 1.4,
+   "screen_texture_colour": 0.0,
+   "availability_esim": 1.4,
+   "social_status": 0.0
+  },
+  "2026-09-14": {
+   "n": 36,
+   "neg": 50.0,
+   "apps_not_optimized": 2.8,
+   "camera": 5.6,
+   "durability_crease": 8.3,
+   "price_value": 25.0,
+   "weight_size_buttons": 8.3,
+   "no_face_id": 2.8,
+   "lag_glitches": 2.8,
+   "battery_charging": 2.8,
+   "screen_texture_colour": 0.0,
+   "availability_esim": 2.8,
+   "social_status": 0.0
+  },
+  "2026-10-19": {
+   "n": 233,
+   "neg": 49.4,
+   "apps_not_optimized": 15.0,
+   "camera": 8.2,
+   "durability_crease": 30.9,
+   "price_value": 15.0,
+   "weight_size_buttons": 14.6,
+   "no_face_id": 7.3,
+   "lag_glitches": 4.3,
+   "battery_charging": 1.7,
+   "screen_texture_colour": 6.9,
+   "availability_esim": 7.3,
+   "social_status": 1.3
+  },
+  "2026-10-26": {
+   "n": 217,
+   "neg": 55.3,
+   "apps_not_optimized": 14.7,
+   "camera": 10.1,
+   "durability_crease": 50.7,
+   "price_value": 14.7,
+   "weight_size_buttons": 13.4,
+   "no_face_id": 8.8,
+   "lag_glitches": 5.5,
+   "battery_charging": 3.2,
+   "screen_texture_colour": 5.5,
+   "availability_esim": 5.5,
+   "social_status": 0.0
+  },
+  "2026-11-02": {
+   "n": 105,
+   "neg": 37.1,
+   "apps_not_optimized": 24.8,
+   "camera": 21.9,
+   "durability_crease": 18.1,
+   "price_value": 19.0,
+   "weight_size_buttons": 22.9,
+   "no_face_id": 21.0,
+   "lag_glitches": 4.8,
+   "battery_charging": 2.9,
+   "screen_texture_colour": 5.7,
+   "availability_esim": 2.9,
+   "social_status": 1.9
+  },
+  "2026-11-09": {
+   "n": 59,
+   "neg": 23.7,
+   "apps_not_optimized": 28.8,
+   "camera": 16.9,
+   "durability_crease": 22.0,
+   "price_value": 18.6,
+   "weight_size_buttons": 30.5,
+   "no_face_id": 11.9,
+   "lag_glitches": 11.9,
+   "battery_charging": 3.4,
+   "screen_texture_colour": 3.4,
+   "availability_esim": 3.4,
+   "social_status": 1.7
+  },
+  "2026-11-16": {
+   "n": 41,
+   "neg": 36.6,
+   "apps_not_optimized": 17.1,
+   "camera": 17.1,
+   "durability_crease": 26.8,
+   "price_value": 14.6,
+   "weight_size_buttons": 17.1,
+   "no_face_id": 19.5,
+   "lag_glitches": 14.6,
+   "battery_charging": 7.3,
+   "screen_texture_colour": 4.9,
+   "availability_esim": 2.4,
+   "social_status": 0.0
+  },
+  "2026-11-23": {
+   "n": 96,
+   "neg": 41.7,
+   "apps_not_optimized": 22.9,
+   "camera": 21.9,
+   "durability_crease": 42.7,
+   "price_value": 20.8,
+   "weight_size_buttons": 19.8,
+   "no_face_id": 11.5,
+   "lag_glitches": 10.4,
+   "battery_charging": 5.2,
+   "screen_texture_colour": 6.2,
+   "availability_esim": 7.3,
+   "social_status": 2.1
+  },
+  "2026-11-30": {
+   "n": 192,
+   "neg": 38.0,
+   "apps_not_optimized": 22.4,
+   "camera": 16.7,
+   "durability_crease": 25.5,
+   "price_value": 18.8,
+   "weight_size_buttons": 16.1,
+   "no_face_id": 9.9,
+   "lag_glitches": 6.8,
+   "battery_charging": 4.2,
+   "screen_texture_colour": 5.2,
+   "availability_esim": 5.2,
+   "social_status": 2.1
+  },
+  "2026-12-07": {
+   "n": 92,
+   "neg": 46.7,
+   "apps_not_optimized": 19.6,
+   "camera": 5.4,
+   "durability_crease": 10.9,
+   "price_value": 7.6,
+   "weight_size_buttons": 9.8,
+   "no_face_id": 3.3,
+   "lag_glitches": 5.4,
+   "battery_charging": 1.1,
+   "screen_texture_colour": 4.3,
+   "availability_esim": 1.1,
+   "social_status": 2.2
+  }
+ },
+ "phase": {
+  "apps_not_optimized": {
+   "launch": 11.5,
+   "later": 22.7,
+   "p": 9.4e-07
+  },
+  "camera": {
+   "launch": 8.8,
+   "later": 16.0,
+   "p": 0.00037
+  },
+  "durability_crease": {
+   "launch": 32.0,
+   "later": 26.5,
+   "p": 0.051
+  },
+  "price_value": {
+   "launch": 18.0,
+   "later": 17.0,
+   "p": 0.7
+  },
+  "weight_size_buttons": {
+   "launch": 13.0,
+   "later": 18.3,
+   "p": 0.017
+  },
+  "no_face_id": {
+   "launch": 7.1,
+   "later": 11.8,
+   "p": 0.01
+  },
+  "lag_glitches": {
+   "launch": 4.1,
+   "later": 7.6,
+   "p": 0.019
+  },
+  "battery_charging": {
+   "launch": 2.3,
+   "later": 3.7,
+   "p": 0.2
+  },
+  "screen_texture_colour": {
+   "launch": 4.7,
+   "later": 5.3,
+   "p": 0.72
+  },
+  "availability_esim": {
+   "launch": 5.6,
+   "later": 4.0,
+   "p": 0.26
+  },
+  "social_status": {
+   "launch": 0.6,
+   "later": 1.8,
+   "p": 0.11
+  },
+  "negative": {
+   "launch": 46.1,
+   "later": 40.3,
+   "p": 0.056
+  }
+ },
+ "phase_n": {
+  "later": 618,
+  "launch": 532
+ },
+ "tt_engagement": {
+  "median_plays": {
+   "mixed": 44822,
+   "negative": 32313,
+   "positive": 34948
+  },
+  "mw_p": 0.9
+ },
+ "x_engagement": {
+  "mixed": 5835,
+  "negative": 4806,
+  "positive": 6391
+ },
+ "tt_ad_share": {
+  "Anglosphere": {
+   "n": 113,
+   "ad": 0.0
+  },
+  "Europe": {
+   "n": 60,
+   "ad": 0.0
+  },
+  "East Asia": {
+   "n": 52,
+   "ad": 3.8
+  },
+  "Southeast Asia": {
+   "n": 59,
+   "ad": 1.7
+  },
+  "South Asia": {
+   "n": 0,
+   "ad": NaN
+  },
+  "Middle East & N. Africa": {
+   "n": 50,
+   "ad": 30.0
+  },
+  "Sub-Saharan Africa": {
+   "n": 26,
+   "ad": 61.5
+  },
+  "Latin America": {
+   "n": 40,
+   "ad": 7.5
+  }
+ },
+ "verdict_platform": {
+  "TikTok": {
+   "positive": 38.5,
+   "mixed": 37.2,
+   "negative": 24.3
+  },
+  "YouTube": {
+   "mixed": 64.4,
+   "positive": 27.2,
+   "negative": 8.3
+  },
+  "X": {
+   "negative": 46.2,
+   "positive": 38.4,
+   "mixed": 15.3
+  },
+  "Reddit": {
+   "negative": 52.0,
+   "positive": 27.6,
+   "mixed": 20.4
+  }
+ }
+}

@@ -1,0 +1,15 @@
+# secrets: never commit
+*.cookies.txt
+cookies*.txt
+.cookies.txt
+.env
+*.key
+
+# media and caches
+*.mp4
+*.mov
+*.webm
+subs/
+__pycache__/
+*.pyc
+.DS_Store

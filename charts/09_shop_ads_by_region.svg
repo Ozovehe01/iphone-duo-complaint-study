@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="374.4pt" viewBox="0 0 720 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T09:37:49.460042</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4 
+L 720 374.4 
+L 720 0 
+L 0 0 
+z
+" style="fill: #0e1120"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 216 329.472 
+L 662.4 329.472 
+L 662.4 67.392 
+L 216 67.392 
+z
+" style="fill: #0e1120"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 216 317.559273 
+L 216 317.559273 
+L 216 295.899769 
+L 216 295.899769 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #5a7fae"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 216 281.460099 
+L 216 281.460099 
+L 216 259.800595 
+L 216 259.800595 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #5a7fae"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 216 245.360926 
+L 226.1184 245.360926 
+L 226.1184 223.701421 
+L 216 223.701421 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #5a7fae"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 216 209.261752 
+L 238.6176 209.261752 
+L 238.6176 187.602248 
+L 216 187.602248 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #5a7fae"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 216 173.162579 
+L 260.64 173.162579 
+L 260.64 151.503074 
+L 216 151.503074 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #5a7fae"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 216 137.063405 
+L 394.56 137.063405 
+L 394.56 115.403901 
+L 216 115.403901 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #e0787a"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 216 100.964231 
+L 582.048 100.964231 
+L 582.048 79.304727 
+L 216 79.304727 
+z
+" clip-path="url(#p89918db8e7)" style="fill: #e0787a"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="311.815458" transform="rotate(-0 212.5 311.815458)">Anglosphere  (113)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="275.716285" transform="rotate(-0 212.5 275.716285)">Europe  (60)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="239.617111" transform="rotate(-0 212.5 239.617111)">Southeast Asia  (59)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="203.517938" transform="rotate(-0 212.5 203.517938)">East Asia  (52)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="167.418764" transform="rotate(-0 212.5 167.418764)">Latin America  (40)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="131.31959" transform="rotate(-0 212.5 131.31959)">Middle East &amp; N. Africa  (50)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="212.5" y="95.220417" transform="rotate(-0 212.5 95.220417)">Sub-Saharan Africa  (26)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 216 329.472 
+L 216 67.392 
+" style="fill: none; stroke: #2a2f4a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="221.952" y="310.549101" transform="rotate(-0 221.952 310.549101)">0%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="221.952" y="274.449927" transform="rotate(-0 221.952 274.449927)">0%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="232.0704" y="238.350754" transform="rotate(-0 232.0704 238.350754)">2%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="244.5696" y="202.25158" transform="rotate(-0 244.5696 202.25158)">4%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="266.592" y="166.152407" transform="rotate(-0 266.592 166.152407)">8%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="400.512" y="130.053233" transform="rotate(-0 400.512 130.053233)">30%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="588" y="93.954059" transform="rotate(-0 588 93.954059)">62%</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 17px; font-family: 'Lora'; text-anchor: start; fill: #e9e6ef" x="28.8" y="30.206" transform="rotate(-0 28.8 30.206)">In Africa and the Middle East, TikTok is a shop window</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #9a98ad" x="28.8" y="45.2555" transform="rotate(-0 28.8 45.2555)">Share of each region's TikTok iPhone Duo videos that are phone-shop ads rather than opinions (number of videos in brackets).</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: start; fill: #9a98ad" x="28.8" y="363.230918" transform="rotate(-0 28.8 363.230918)">Source: 3,522 public TikTok, YouTube, X &amp; Reddit posts, Sept 9 – Dec 8 2026; AI-coded, hand-checked.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p89918db8e7">
+   <rect x="216" y="67.392" width="446.4" height="262.08"/>
+  </clipPath>
+ </defs>
+</svg>
