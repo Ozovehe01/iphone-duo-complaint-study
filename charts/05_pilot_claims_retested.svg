@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="417.6pt" viewBox="0 0 756 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T13:43:11.888012</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 756 417.6 
+L 756 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 226.8 325.728 
+L 559.44 325.728 
+L 559.44 75.168 
+L 226.8 75.168 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mb5207faca9" d="M 0 0 
+L 0 3.5 
+" style="stroke: #5f6368; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb5207faca9" x="226.8" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="226.8" y="341.931125" transform="rotate(-0 226.8 341.931125)">0.3</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mb5207faca9" x="292.399811" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="292.399811" y="341.931125" transform="rotate(-0 292.399811 341.931125)">0.5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mb5207faca9" x="381.413207" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="381.413207" y="341.931125" transform="rotate(-0 381.413207 341.931125)">1</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mb5207faca9" x="470.426604" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="470.426604" y="341.931125" transform="rotate(-0 470.426604 341.931125)">2</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb5207faca9" x="559.44" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="559.44" y="341.931125" transform="rotate(-0 559.44 341.931125)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <defs>
+       <path id="meda6b1409d" d="M 0 0 
+L 0 2 
+" style="stroke: #5f6368; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#meda6b1409d" x="263.743897" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#meda6b1409d" x="315.813396" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#meda6b1409d" x="335.609301" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#meda6b1409d" x="352.757294" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#meda6b1409d" x="367.882895" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#meda6b1409d" x="522.496103" y="325.728" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="393.12" y="357.425754" transform="rotate(-0 393.12 357.425754)">Odds ratio (log scale).  Left of 1 = less likely, right of 1 = more likely</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(49.435156 288.787962)">English-speaking posts complain more</text>
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(119.810859 300.282591)">about the matte screen</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(79.864844 229.130819)">East Asia complains more about</text>
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(181.602422 240.625448)">durability</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(79.864844 169.473677)">East Asia complains more about</text>
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(114.179141 180.968306)">weight, size and buttons</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(52.058047 109.816534)">US/Europe complain more about price</text>
+      <text style="font-size: 9.5px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(159.91125 121.311163)">than East Asia</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 306.953388 110.962286 
+L 430.888291 110.962286 
+" clip-path="url(#p55340e3358)" style="fill: none; stroke: #5f6368; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <defs>
+     <path id="m640b24488d" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #5f6368"/>
+    </defs>
+    <g clip-path="url(#p55340e3358)">
+     <use xlink:href="#m640b24488d" x="367.882895" y="110.962286" style="fill: #5f6368; stroke: #5f6368"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 373.467218 170.619429 
+L 506.565362 170.619429 
+" clip-path="url(#p55340e3358)" style="fill: none; stroke: #1f5f99; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <defs>
+     <path id="md9ff3454cb" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #1f5f99"/>
+    </defs>
+    <g clip-path="url(#p55340e3358)">
+     <use xlink:href="#md9ff3454cb" x="440.155333" y="170.619429" style="fill: #1f5f99; stroke: #1f5f99"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 309.226353 230.276571 
+L 435.183647 230.276571 
+" clip-path="url(#p55340e3358)" style="fill: none; stroke: #5f6368; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p55340e3358)">
+     <use xlink:href="#m640b24488d" x="372.093738" y="230.276571" style="fill: #5f6368; stroke: #5f6368"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 294.942848 289.933714 
+L 455.461426 289.933714 
+" clip-path="url(#p55340e3358)" style="fill: none; stroke: #5f6368; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p55340e3358)">
+     <use xlink:href="#m640b24488d" x="376.17088" y="289.933714" style="fill: #5f6368; stroke: #5f6368"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 381.413207 325.728 
+L 381.413207 75.168 
+" clip-path="url(#p55340e3358)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5f6368"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 226.8 325.728 
+L 226.8 75.168 
+" style="fill: none; stroke: #c8c8c8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 226.8 325.728 
+L 559.44 325.728 
+" style="fill: none; stroke: #c8c8c8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 108.791387)">OR 0.90 (0.56–1.47)</text>
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 119.681036)">p = 0.68, not supported</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 168.44853)">OR 1.58 (0.94–2.65)</text>
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 179.338179)">p = 0.08, leans yes, not significant</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 228.105673)">OR 0.93 (0.57–1.52)</text>
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 238.995321)">p = 0.78, not supported</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 287.762816)">OR 0.96 (0.51–1.78)</text>
+    <text style="font-size: 9px; font-family: 'Inter'; fill: #1a1a1a" transform="translate(572.7456 298.652464)">p = 0.89, not supported</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 600; font-size: 14.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="26.46" y="32.838875" transform="rotate(-0 26.46 32.838875)">The pilot study's three claims, retested on the full data</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #5f6368" x="26.46" y="53.5355" transform="rotate(-0 26.46 53.5355)">Odds ratio of the first group raising the complaint, compared with the second, after accounting for platform.</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 8px; font-family: 'Inter'; fill: #9aa0a6" transform="translate(26.46 386.282703)">Lines show 95% confidence intervals. A line that crosses 1 means no clear difference.</text>
+   <text style="font-size: 8px; font-family: 'Inter'; fill: #9aa0a6" transform="translate(26.46 400.001609)">Source: public TikTok, YouTube, X and Reddit posts about the iPhone Duo, Sept 9 – Dec 8, 2026.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p55340e3358">
+   <rect x="226.8" y="75.168" width="332.64" height="250.56"/>
+  </clipPath>
+ </defs>
+</svg>

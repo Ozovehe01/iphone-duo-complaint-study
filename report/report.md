@@ -51,7 +51,7 @@ I'm keeping this list in mind for the rest of the report, because almost every m
 
 ## Who I heard from
 
-![Sample by region and platform](../charts/10_sample_by_region_platform.png)
+![Sample by region and platform](../charts/10_posts_by_region_and_platform.png)
 
 In total that's 3,522 coded items:
 
@@ -79,7 +79,7 @@ My first instinct was to rank the complaints across everything.
 
 On that view, durability wins easily at 30%. But when I split it by platform, the ranking fell apart.
 
-![Two conversations](../charts/11_complaints_by_where_you_listen.png)
+![Two conversations](../charts/11_video_vs_reddit.png)
 
 **On TikTok and YouTube**, where people film themselves using the phone, the top complaints are:
 
@@ -102,9 +102,9 @@ Leave Reddit out and durability drops to fourth place (25%). I had durability as
 
 This was the question I started with, and I wanted it to be true. The way I tested it was simple. For each complaint, I asked whether knowing someone's region tells you anything more about whether they'll raise it once you already know which platform they posted on. Without that control, a region that happens to be mostly Reddit looks angry because of Reddit, not because of the region.
 
-![Region heatmap](../charts/03_complaints_by_region_heatmap.png)
+![Region heatmap](../charts/03_complaints_by_region.png)
 
-![Region tests](../charts/04_region_effect_tests.png)
+![Handling complaints by region](../charts/04_handling_by_region.png)
 
 For 9 of the 11 original complaint topics, region adds nothing I'd trust. The two new topics I added later (hinge feel, and the repair and replacement experience) don't vary by region either.
 
@@ -136,7 +136,7 @@ None of these are tested here.
 
 ## Retesting the first study's claims
 
-![Hypotheses retested](../charts/05_hypotheses_forest_plot.png)
+![Hypotheses retested](../charts/05_pilot_claims_retested.png)
 
 The three patterns from the pilot, on ten times the data:
 
@@ -152,7 +152,7 @@ Why did the pilot mislead me? TikTok alone over-represented a handful of very po
 
 ## How the story moved
 
-![Event timeline](../charts/13_event_timeline.png)
+![Event timeline](../charts/13_timeline_with_events.png)
 
 This chart is my favourite because it shows the conversation reacting to events. The counts depend on what the searches returned, so look at the shape, not the exact heights.
 
@@ -163,7 +163,7 @@ This chart is my favourite because it shows the conversation reacting to events.
 - **Late November:** Apple switched from swapping whole phones to repairing them.
 - **December 2:** Bloomberg reported a shortage of replacement screens in Apple Stores, backed by an internal memo. Durability complaints climb again, along with hinge-feel and repair complaints. The second wave is smaller, but it's there.
 
-![Launch vs later](../charts/07_launch_vs_later.png)
+![Launch vs later](../charts/07_before_after_nov1.png)
 
 Splitting the opinion posts at November 1 shows a second, quieter shift. People stopped talking about the phone breaking and started talking about what it's like to use:
 
@@ -178,7 +178,7 @@ I read this as the honeymoon ending in a specific way. The phone didn't get wors
 
 ## Promise against reality
 
-![Promise vs reality](../charts/12_promise_vs_reality.png)
+![Promise vs reality](../charts/12_praise_vs_complaints.png)
 
 This is the comparison I'd show someone at Apple.
 
@@ -200,7 +200,7 @@ It's also worth asking what Apple didn't promise. There was no fold-cycle number
 
 ## Where you listen changes what you hear
 
-![Platform tone](../charts/08_platform_tone.png)
+![Platform tone](../charts/08_verdict_by_platform.png)
 
 The mood of each platform:
 

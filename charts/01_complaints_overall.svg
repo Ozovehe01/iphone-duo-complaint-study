@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="446.4pt" viewBox="0 0 720 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="475.2pt" viewBox="0 0 720 475.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-08T09:37:47.489333</dc:date>
+    <dc:date>2026-12-08T13:43:11.081594</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,230 +21,379 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 446.4 
-L 720 446.4 
+   <path d="M 0 475.2 
+L 720 475.2 
 L 720 0 
 L 0 0 
 z
-" style="fill: #0e1120"/>
+" style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 194.4 401.76 
-L 669.6 401.76 
-L 669.6 71.424 
-L 194.4 71.424 
+    <path d="M 172.8 413.424 
+L 676.8 413.424 
+L 676.8 71.28 
+L 172.8 71.28 
 z
-" style="fill: #0e1120"/>
-   </g>
-   <g id="patch_3">
-    <path d="M 194.4 386.744727 
-L 216.365044 386.744727 
-L 216.365044 369.21277 
-L 194.4 369.21277 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_4">
-    <path d="M 194.4 358.467378 
-L 243.821349 358.467378 
-L 243.821349 340.935421 
-L 194.4 340.935421 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_5">
-    <path d="M 194.4 330.190028 
-L 275.3961 330.190028 
-L 275.3961 312.658071 
-L 194.4 312.658071 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_6">
-    <path d="M 194.4 301.912678 
-L 289.124252 301.912678 
-L 289.124252 284.380721 
-L 194.4 284.380721 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_7">
-    <path d="M 194.4 273.635328 
-L 294.615514 273.635328 
-L 294.615514 256.103371 
-L 194.4 256.103371 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_8">
-    <path d="M 194.4 245.357978 
-L 361.883461 245.357978 
-L 361.883461 227.826022 
-L 194.4 227.826022 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_9">
-    <path d="M 194.4 217.080629 
-L 396.203842 217.080629 
-L 396.203842 199.548672 
-L 194.4 199.548672 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_10">
-    <path d="M 194.4 188.803279 
-L 481.318388 188.803279 
-L 481.318388 171.271322 
-L 194.4 171.271322 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_11">
-    <path d="M 194.4 160.525929 
-L 484.064018 160.525929 
-L 484.064018 142.993972 
-L 194.4 142.993972 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_12">
-    <path d="M 194.4 132.248579 
-L 499.164986 132.248579 
-L 499.164986 114.716622 
-L 194.4 114.716622 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #5a7fae"/>
-   </g>
-   <g id="patch_13">
-    <path d="M 194.4 103.97123 
-L 607.617391 103.97123 
-L 607.617391 86.439273 
-L 194.4 86.439273 
-z
-" clip-path="url(#pc714dd3968)" style="fill: #9cc6e0"/>
+" style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_1">
-    <g id="ytick_1">
-     <g id="line2d_1"/>
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 172.8 413.424 
+L 172.8 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mc759754954" d="M 0 0 
+L 0 3.5 
+" style="stroke: #5f6368; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc759754954" x="172.8" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
      <g id="text_1">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="383.064686" transform="rotate(-0 190.9 383.064686)">Social / status</text>
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="172.8" y="429.627125" transform="rotate(-0 172.8 429.627125)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 247.6125 413.424 
+L 247.6125 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc759754954" x="247.6125" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="247.6125" y="429.627125" transform="rotate(-0 247.6125 429.627125)">5%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 322.425 413.424 
+L 322.425 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc759754954" x="322.425" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="322.425" y="429.627125" transform="rotate(-0 322.425 429.627125)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 397.2375 413.424 
+L 397.2375 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc759754954" x="397.2375" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="397.2375" y="429.627125" transform="rotate(-0 397.2375 429.627125)">15%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 472.05 413.424 
+L 472.05 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc759754954" x="472.05" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="472.05" y="429.627125" transform="rotate(-0 472.05 429.627125)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 546.8625 413.424 
+L 546.8625 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc759754954" x="546.8625" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="546.8625" y="429.627125" transform="rotate(-0 546.8625 429.627125)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 621.675 413.424 
+L 621.675 71.28 
+" clip-path="url(#p84723025c1)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc759754954" x="621.675" y="413.424" style="fill: #5f6368; stroke: #5f6368; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="621.675" y="429.627125" transform="rotate(-0 621.675 429.627125)">30%</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: middle; fill: #5f6368" x="424.8" y="445.121754" transform="rotate(-0 424.8 445.121754)">Share of opinion posts</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="99.316194" transform="rotate(-0 169.3 99.316194)">Durability / crease</text>
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_2"/>
-     <g id="text_2">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="354.787337" transform="rotate(-0 190.9 354.787337)">Battery</text>
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="123.962786" transform="rotate(-0 169.3 123.962786)">Weight, size, buttons</text>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_3"/>
-     <g id="text_3">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="326.509987" transform="rotate(-0 190.9 326.509987)">Availability / eSIM</text>
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="148.609379" transform="rotate(-0 169.3 148.609379)">Price / value</text>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_4"/>
-     <g id="text_4">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="298.232637" transform="rotate(-0 190.9 298.232637)">Lag / glitches</text>
+     <g id="line2d_18"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="173.255972" transform="rotate(-0 169.3 173.255972)">Apps don't fit screen</text>
      </g>
     </g>
     <g id="ytick_5">
-     <g id="line2d_5"/>
-     <g id="text_5">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="269.955287" transform="rotate(-0 190.9 269.955287)">Matte screen / colour</text>
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="197.902565" transform="rotate(-0 169.3 197.902565)">Camera</text>
      </g>
     </g>
     <g id="ytick_6">
-     <g id="line2d_6"/>
-     <g id="text_6">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="241.677938" transform="rotate(-0 190.9 241.677938)">No Face ID</text>
+     <g id="line2d_20"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="222.549157" transform="rotate(-0 169.3 222.549157)">No Face ID</text>
      </g>
     </g>
     <g id="ytick_7">
-     <g id="line2d_7"/>
-     <g id="text_7">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="213.400588" transform="rotate(-0 190.9 213.400588)">Camera</text>
+     <g id="line2d_21"/>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="247.19575" transform="rotate(-0 169.3 247.19575)">Hinge feel</text>
      </g>
     </g>
     <g id="ytick_8">
-     <g id="line2d_8"/>
-     <g id="text_8">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="185.123238" transform="rotate(-0 190.9 185.123238)">Apps don't fit screen</text>
+     <g id="line2d_22"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="271.842343" transform="rotate(-0 169.3 271.842343)">Matte screen / colour</text>
      </g>
     </g>
     <g id="ytick_9">
-     <g id="line2d_9"/>
-     <g id="text_9">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="156.845888" transform="rotate(-0 190.9 156.845888)">Price / value</text>
+     <g id="line2d_23"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="296.488935" transform="rotate(-0 169.3 296.488935)">Lag / glitches</text>
      </g>
     </g>
     <g id="ytick_10">
-     <g id="line2d_10"/>
-     <g id="text_10">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="128.568538" transform="rotate(-0 190.9 128.568538)">Weight / size / buttons</text>
+     <g id="line2d_24"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="321.135528" transform="rotate(-0 169.3 321.135528)">Availability / eSIM</text>
      </g>
     </g>
     <g id="ytick_11">
-     <g id="line2d_11"/>
-     <g id="text_11">
-      <text style="font-size: 10.5px; font-family: 'Inter'; text-anchor: end; fill: #e9e6ef" x="190.9" y="100.291189" transform="rotate(-0 190.9 100.291189)">Durability / crease</text>
+     <g id="line2d_25"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="345.782121" transform="rotate(-0 169.3 345.782121)">Repair / replacement</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_26"/>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="370.428714" transform="rotate(-0 169.3 370.428714)">Battery</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_27"/>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'Inter'; text-anchor: end; fill: #1a1a1a" x="169.3" y="395.075306" transform="rotate(-0 169.3 395.075306)">Social / status</text>
      </g>
     </g>
    </g>
+   <g id="patch_3">
+    <path d="M 172.8 102.112887 
+L 622.8 102.112887 
+L 622.8 86.832 
+L 172.8 86.832 
+z
+" clip-path="url(#p84723025c1)" style="fill: #1f5f99"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 172.8 126.75948 
+L 504.675 126.75948 
+L 504.675 111.478593 
+L 172.8 111.478593 
+z
+" clip-path="url(#p84723025c1)" style="fill: #1f5f99"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 172.8 151.406073 
+L 488.925 151.406073 
+L 488.925 136.125185 
+L 172.8 136.125185 
+z
+" clip-path="url(#p84723025c1)" style="fill: #1f5f99"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 172.8 176.052666 
+L 485.55 176.052666 
+L 485.55 160.771778 
+L 172.8 160.771778 
+z
+" clip-path="url(#p84723025c1)" style="fill: #1f5f99"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 172.8 200.699258 
+L 393.3 200.699258 
+L 393.3 185.418371 
+L 172.8 185.418371 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 172.8 225.345851 
+L 355.05 225.345851 
+L 355.05 210.064964 
+L 172.8 210.064964 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 172.8 249.992444 
+L 333.675 249.992444 
+L 333.675 234.711556 
+L 172.8 234.711556 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 172.8 274.639036 
+L 281.925 274.639036 
+L 281.925 259.358149 
+L 172.8 259.358149 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 172.8 299.285629 
+L 276.3 299.285629 
+L 276.3 284.004742 
+L 172.8 284.004742 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 172.8 323.932222 
+L 261.675 323.932222 
+L 261.675 308.651334 
+L 172.8 308.651334 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 172.8 348.578815 
+L 247.05 348.578815 
+L 247.05 333.297927 
+L 172.8 333.297927 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
+   </g>
    <g id="patch_14">
-    <path d="M 194.4 401.76 
-L 194.4 71.424 
-" style="fill: none; stroke: #2a2f4a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 172.8 373.225407 
+L 226.8 373.225407 
+L 226.8 357.94452 
+L 172.8 357.94452 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
    </g>
-   <g id="text_12">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="223.22912" y="381.616444" transform="rotate(-0 223.22912 381.616444)">1.6%</text>
+   <g id="patch_15">
+    <path d="M 172.8 397.872 
+L 196.425 397.872 
+L 196.425 382.591113 
+L 172.8 382.591113 
+z
+" clip-path="url(#p84723025c1)" style="fill: #b8bcc2"/>
    </g>
-   <g id="text_13">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="250.685425" y="353.339094" transform="rotate(-0 250.685425 353.339094)">3.6%</text>
-   </g>
-   <g id="text_14">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="282.260176" y="325.061745" transform="rotate(-0 282.260176 325.061745)">5.9%</text>
-   </g>
-   <g id="text_15">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="295.988329" y="296.784395" transform="rotate(-0 295.988329 296.784395)">6.9%</text>
-   </g>
-   <g id="text_16">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="301.47959" y="268.507045" transform="rotate(-0 301.47959 268.507045)">7.3%</text>
-   </g>
-   <g id="text_17">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="368.747537" y="240.229695" transform="rotate(-0 368.747537 240.229695)">12.2%</text>
-   </g>
-   <g id="text_18">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="403.067919" y="211.952346" transform="rotate(-0 403.067919 211.952346)">14.7%</text>
-   </g>
-   <g id="text_19">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="488.182464" y="183.674996" transform="rotate(-0 488.182464 183.674996)">20.9%</text>
-   </g>
-   <g id="text_20">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="490.928095" y="155.397646" transform="rotate(-0 490.928095 155.397646)">21.1%</text>
-   </g>
-   <g id="text_21">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="506.029063" y="127.120296" transform="rotate(-0 506.029063 127.120296)">22.2%</text>
+   <g id="patch_16">
+    <path d="M 172.8 413.424 
+L 676.8 413.424 
+" style="fill: none; stroke: #c8c8c8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_22">
-    <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #e9e6ef" x="614.481468" y="98.842946" transform="rotate(-0 614.481468 98.842946)">30.1%</text>
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="628.2" y="97.928254" transform="rotate(-0 628.2 97.928254)">30%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="510.075" y="122.574847" transform="rotate(-0 510.075 122.574847)">22%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="494.325" y="147.22144" transform="rotate(-0 494.325 147.22144)">21%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="490.95" y="171.868032" transform="rotate(-0 490.95 171.868032)">21%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="398.7" y="196.514625" transform="rotate(-0 398.7 196.514625)">15%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="360.45" y="221.161218" transform="rotate(-0 360.45 221.161218)">12%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="339.075" y="245.807811" transform="rotate(-0 339.075 245.807811)">11%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="287.325" y="270.454403" transform="rotate(-0 287.325 270.454403)">7%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="281.7" y="295.100996" transform="rotate(-0 281.7 295.100996)">7%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="267.075" y="319.747589" transform="rotate(-0 267.075 319.747589)">6%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="252.45" y="344.394181" transform="rotate(-0 252.45 344.394181)">5%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="232.2" y="369.040774" transform="rotate(-0 232.2 369.040774)">4%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="201.825" y="393.687367" transform="rotate(-0 201.825 393.687367)">2%</text>
    </g>
   </g>
-  <g id="text_23">
-   <text style="font-size: 17px; font-family: 'Lora'; text-anchor: start; fill: #e9e6ef" x="28.8" y="32.726" transform="rotate(-0 28.8 32.726)">What people complain about</text>
+  <g id="text_35">
+   <text style="font-weight: 600; font-size: 14.5px; font-family: 'Inter'; text-anchor: start; fill: #1a1a1a" x="25.2" y="35.430875" transform="rotate(-0 25.2 35.430875)">Complaints about the iPhone Duo, all platforms</text>
   </g>
-  <g id="text_24">
-   <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #9a98ad" x="28.8" y="52.0955" transform="rotate(-0 28.8 52.0955)">Share of 1,330 opinion posts raising each complaint (a post can raise several)</text>
+  <g id="text_36">
+   <text style="font-size: 10px; font-family: 'Inter'; text-anchor: start; fill: #5f6368" x="25.2" y="59.5835" transform="rotate(-0 25.2 59.5835)">Share of 1,330 opinion posts that raise each complaint. A post can raise more than one.</text>
   </g>
-  <g id="text_25">
-   <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: start; fill: #9a98ad" x="28.8" y="433.430918" transform="rotate(-0 28.8 433.430918)">Source: 3,522 public TikTok, YouTube, X &amp; Reddit posts, Sept 9 – Dec 8 2026; AI-coded, hand-checked.</text>
+  <g id="text_37">
+   <text style="font-size: 8px; font-family: 'Inter'; text-anchor: start; fill: #9aa0a6" x="25.2" y="455.873609" transform="rotate(-0 25.2 455.873609)">Source: public TikTok, YouTube, X and Reddit posts about the iPhone Duo, Sept 9 – Dec 8, 2026.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pc714dd3968">
-   <rect x="194.4" y="71.424" width="475.2" height="330.336"/>
+  <clipPath id="p84723025c1">
+   <rect x="172.8" y="71.28" width="504" height="342.144"/>
   </clipPath>
  </defs>
 </svg>

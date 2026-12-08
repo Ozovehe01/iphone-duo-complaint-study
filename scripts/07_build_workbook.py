@@ -12,7 +12,7 @@ T = list(L); T11 = T[:11]
 CL = ['Anglosphere', 'Europe', 'East Asia', 'Southeast Asia', 'South Asia', 'Middle East & N. Africa', 'Sub-Saharan Africa', 'Latin America']
 F = Font(name='Arial', size=10); FB = Font(name='Arial', size=10, bold=True, color='FFFFFF'); FT = Font(name='Arial', size=14, bold=True); FN = Font(name='Arial', size=9, italic=True, color='666666')
 HF = PatternFill('solid', fgColor='1F2A44'); thin = Side(style='thin', color='DDDDDD')
-SRC = 'Source: 3,522 public TikTok, YouTube, X & Reddit posts (Sept 9 – Dec 8 2026), AI-coded and hand-checked; statistics in Python (statsmodels). Percentages stored as fractions.'
+SRC = 'Source: 3,522 public TikTok, YouTube, X and Reddit posts about the iPhone Duo, Sept 9 – Dec 8, 2026. Percentages are stored as fractions.'
 P = lambda v: None if v is None else v / 100
 wb = Workbook()
 def sheet(name, title, headers, rows, note, widths=None, fmt=None):
