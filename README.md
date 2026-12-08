@@ -26,7 +26,13 @@ The full write-up is in `report/report.md`, with a rendered PDF next to it.
 
 Video files, API keys and browser cookies are all left out on purpose.
 
-The posts in `data/raw/` are public posts, but they're other people's words. This repo is private, and I'd keep it that way, or strip `data/raw/` and `evidence/` before making it public.
+## Licence
+
+- **Code** (`scripts/`): MIT.
+- **Report, charts, docs and coded data**: CC BY 4.0. You can use them freely, including commercially, as long as you credit this study and link to it.
+- **Third-party content**: the posts in `data/raw/` and the frames in `evidence/` still belong to their authors and aren't covered by either licence.
+
+See `LICENSE` for the full terms.
 
 ## Rerunning it
 
